@@ -1,6 +1,6 @@
 # NovelAI Studio (`nai.studio`) v0.4.0
 
-NeuroBook 的 NovelAI 文生图工作室插件（公开纯净版，不含任何预置密钥、私人画师串或个人角色库）。
+NeuroBook 的 NovelAI 文生图工作室插件。
 
 ## 主要功能
 
