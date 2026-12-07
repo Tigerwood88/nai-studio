@@ -1,6 +1,6 @@
 # NovelAI Studio (`nai.studio`) v0.4.0
 
-NeuroBook 的 NovelAI 文生图工作室插件。
+NeuroBook(https://github.com/notnotype/neuro-book) 的 NovelAI 文生图工作室插件。
 
 ## 主要功能
 
